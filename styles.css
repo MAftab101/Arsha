@@ -1,0 +1,72 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.container a {
+  color: white !important;
+  font-weight: 3px;
+}
+.main {
+  background: rgb(102, 0, 255);
+}
+.img1 {
+  animation: move 0.7s alternate infinite;
+}
+@keyframes move {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10px);
+  }
+}
+.gray-line {
+  width: 150px;
+  height: 4px;
+  background-color: rgb(185, 184, 184);
+  margin: auto;
+  position: relative;
+}
+.blue-line {
+  width: 50%;
+  height: 6px;
+  margin: auto;
+  background-color: rgb(44, 44, 246);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.row .icons i {
+  color: aqua;
+}
+.cardd {
+  overflow: hidden;
+  position: relative;
+}
+.cardd img {
+  transition: all 0.4s;
+}
+
+.contentt {
+  z-index: 111;
+  position: relative;
+}
+
+.cardd:hover img {
+  transform: scale(1.3);
+  cursor: pointer;
+}
+.ccc .content {
+  transition: all 0.4s;
+}
+
+.ccc:hover .content {
+  transform: translateY(-20px);
+  cursor: pointer;
+}
+.bg-picture {
+    background: rgba(108, 80, 252, 0.5) 
+              url("https://bootstrapmade.com/content/demo/Arsha/assets/img/bg/bg-8.webp");
+
+}
